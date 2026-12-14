@@ -64,7 +64,8 @@ The store knows **TOTAL** sales, but not **WHAT** drives them.
 
 ## 📁 6. Files
 
-- `Retail ML models.ipynb` — EDA + ML code
+- `Retail EDA.ipynb` — Exploratory Data Analysis: revenue, category, gender, age, monthly trend, correlations.
+-` Retail ML models.ipynb`
 - `retail_sales.csv` — Dataset
 
 ## ▶️ 7. How to run
